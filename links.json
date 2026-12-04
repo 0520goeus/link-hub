@@ -1,0 +1,63 @@
+{
+  "updated_at": "2026-12-04T22:49:27+09:00",
+  "keyword": "링크",
+  "evergreen_offers": [
+    {
+      "badge": "BEST · 즉시 다운로드",
+      "title": "2026 직장인·1인셀러 무매크로 자동계산 워크북 4종 번들",
+      "subtitle": "스마트스토어 마진·ROAS + 대출·전월세 비교 + 가계부 대시보드 + 연말정산 환급 계산기 통합본",
+      "price_label": "₩29,000 ($19 평생 소장)",
+      "url": "https://scopekit-studio.lemonsqueezy.com/checkout/buy/ba4f11c6-8609-49c0-a947-39bead163d74",
+      "secondary_url": "https://0520goeus.github.io/excel-store/",
+      "secondary_label": "상세 미리보기",
+      "is_affiliate": false,
+      "accent": "gold"
+    },
+    {
+      "badge": "무료 웹툴 · 실무/생활 계산기",
+      "title": "1초 실측 계산기 통합 연구소 (연말정산·마진·대출·가전 스펙)",
+      "subtitle": "회원가입 0원 · 브라우저에서 바로 계산하는 실무 치트키 모음",
+      "price_label": "100% 무료",
+      "url": "https://0520goeus.github.io/seller-margin-calc/",
+      "secondary_url": "https://0520goeus.github.io/smart-buy-kr/",
+      "secondary_label": "가전 호구방지 판독기",
+      "is_affiliate": true,
+      "accent": "emerald"
+    }
+  ],
+  "saas_affiliates": [
+    {
+      "name": "Notion AI & 실무 자동화 템플릿 스토어",
+      "desc": "직장인·1인창업자 반복 업무 시간을 줄이는 실전 데이터베이스 모음",
+      "url": "https://0520goeus.github.io/excel-store/",
+      "commission_note": "추천 리소스",
+      "is_affiliate": false
+    }
+  ],
+  "reel_links": [
+    {
+      "date": "2026-12-04",
+      "tag": "무료 AI 배경제거",
+      "title": "Pixian.AI — 가입 없이 바로 쓰는 무료 배경제거(누끼) 웹툴",
+      "summary": "드래그 앤 드롭 즉시 배경 투명화 PNG 저장 (0.25MP 구간 무료·무워터마크)",
+      "url": "https://pixian.ai/",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "무료 연말정산 치트키",
+      "title": "2026 연말정산 카드 황금비율 & 환급액 3초 계산기",
+      "summary": "총급여 25% 문턱 기준 신용카드·체크카드 최적 공제 비율 즉시 계산",
+      "url": "https://0520goeus.github.io/yearend-tax-kr/",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "무료 전기세 실측",
+      "title": "한전 누진제 반영 난방·생활가전 24종 한달 전기요금 계산기",
+      "summary": "전기히터 vs 탄소매트·가습기·건조기 하루 사용시간별 월 요금 비교",
+      "url": "https://0520goeus.github.io/elec-calc/",
+      "is_affiliate": true
+    }
+  ]
+}
