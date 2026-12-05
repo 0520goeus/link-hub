@@ -3,71 +3,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>해뎐 실무 치트키 & 무료 AI·웹툴 링크 허브</title>
-  <meta name="description" content="방금 영상에서 본 무료 AI·웹툴·계산기 바로가기와 직장인·1인셀러 시간 아끼는 자동화 템플릿 모음" />
+  <title>툴도감 & 해뎐 — 무료 AI·꿀사이트 아카이브 & 자취 실측 기준표</title>
+  <meta name="description" content="월 구독료·작업 시간 줄이는 무료 AI·꿀사이트 아카이브와 자취·원룸 실용 살림 기준표" />
   <meta name="google-site-verification" content="E0MKLI_9g0wTNR9pjNKmxb_QGiA51AIK93dV9qBKumg" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8749404731911210" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
-      --bg: #0b1020;
-      --card: #131b33;
-      --card-hover: #192444;
-      --border: rgba(255,255,255,0.09);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --gold: #facc15;
-      --emerald: #34d399;
-      --blue: #38bdf8;
+      --bg: #0b1020; --card: #131b33; --card-hover: #192444;
+      --border: rgba(255,255,255,0.09); --text: #f8fafc; --muted: #94a3b8;
+      --gold: #ffe84d; --emerald: #34d399; --blue: #38bdf8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
       background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
-      color: var(--text);
-      line-height: 1.5;
-      min-height: 100vh;
-      padding: 18px 14px 56px;
+      color: var(--text); line-height: 1.5; min-height: 100vh; padding: 16px 14px 56px;
     }
     .wrap { max-width: 540px; margin: 0 auto; }
     .disclosure {
       font-size: 11.5px; color: #cbd5e1; background: rgba(255,255,255,0.06);
-      border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; margin-bottom: 16px;
+      border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; margin-bottom: 14px;
     }
-    header { text-align: center; margin-bottom: 18px; }
+    header { text-align: center; margin-bottom: 14px; }
     .avatar-pill {
-      display: inline-block; font-size: 12px; font-weight: 700; color: var(--bg);
-      background: linear-gradient(90deg, var(--gold), var(--emerald));
-      padding: 4px 12px; border-radius: 999px; margin-bottom: 8px;
+      display: inline-block; font-size: 12px; font-weight: 800; color: #0f172a;
+      background: var(--gold); padding: 4px 12px; border-radius: 999px; margin-bottom: 8px;
     }
-    header h1 { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
-    header p { font-size: 13.5px; color: var(--muted); }
+    header h1 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+    header p { font-size: 13px; color: var(--muted); }
+    .mode-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0; }
+    .mode-btn {
+      padding: 10px; border-radius: 11px; border: 1px solid var(--border); background: var(--card);
+      color: var(--muted); font-weight: 800; font-size: 13.5px; cursor: pointer; font-family: inherit;
+    }
+    .mode-btn.active { background: var(--gold); color: #0f172a; border-color: var(--gold); }
     .sec-title {
-      font-size: 13px; font-weight: 700; color: #cbd5e1; margin: 20px 2px 10px;
+      font-size: 13px; font-weight: 800; color: #e2e8f0; margin: 18px 2px 9px;
       display: flex; justify-content: space-between; align-items: center;
     }
     .offer-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-      padding: 16px; margin-bottom: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.28);
+      background: linear-gradient(160deg, #1b2442 0%, #131a30 100%);
+      border: 1px solid rgba(255,232,77,0.45); border-radius: 16px;
+      padding: 15px; margin-bottom: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.28);
     }
-    .offer-gold { border-color: rgba(250,204,21,0.45); background: linear-gradient(160deg, #1b2442 0%, #131a30 100%); }
-    .offer-emerald { border-color: rgba(52,211,153,0.35); }
-    .offer-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+    .offer-top { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
     .badge { font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 6px; background: var(--gold); color: #0f172a; }
-    .offer-emerald .badge { background: var(--emerald); }
-    .price { margin-left: auto; font-size: 13px; font-weight: 800; color: var(--gold); }
-    .offer-card h2 { font-size: 16.5px; font-weight: 800; margin-bottom: 5px; letter-spacing: -0.01em; }
-    .offer-card p { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .price { margin-left: auto; font-size: 13.5px; font-weight: 800; color: var(--gold); }
+    .offer-card h2 { font-size: 16px; font-weight: 800; margin-bottom: 5px; }
+    .offer-card p { font-size: 12.8px; color: var(--muted); margin-bottom: 12px; }
     .btn-row { display: flex; gap: 8px; }
     .btn-pri {
-      flex: 1; text-align: center; text-decoration: none; font-weight: 800; font-size: 14px;
-      padding: 11px 14px; border-radius: 11px; background: var(--gold); color: #0f172a;
+      flex: 1; text-align: center; text-decoration: none; font-weight: 800; font-size: 13.5px;
+      padding: 11px 14px; border-radius: 10px; background: var(--gold); color: #0f172a;
     }
-    .offer-emerald .btn-pri { background: var(--emerald); }
     .btn-sec {
       text-decoration: none; font-weight: 700; font-size: 13px; padding: 11px 13px;
-      border-radius: 11px; background: rgba(255,255,255,0.08); color: var(--text);
+      border-radius: 10px; background: rgba(255,255,255,0.08); color: var(--text);
     }
+    .week-box { background: rgba(19,27,51,0.75); border: 1px solid var(--border); border-radius: 14px; padding: 10px; display: grid; gap: 7px; }
+    .week-chip {
+      display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text);
+      padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,0.03);
+    }
+    .wk-num {
+      width: 22px; height: 22px; border-radius: 99px; background: rgba(56,189,248,0.2);
+      color: var(--blue); font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .wk-body { flex: 1; display: grid; }
+    .wk-body strong { font-size: 13.5px; }
+    .wk-body small { font-size: 11.5px; color: var(--muted); }
     .search-box {
       width: 100%; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--border);
       background: rgba(19,27,51,0.9); color: var(--text); font-size: 14px; margin-bottom: 10px;
@@ -75,87 +80,136 @@
     .tool-item {
       display: flex; justify-content: space-between; align-items: center; gap: 12px;
       text-decoration: none; color: var(--text); background: var(--card);
-      border: 1px solid var(--border); border-radius: 14px; padding: 14px 15px; margin-bottom: 9px;
-      transition: transform 0.12s ease, background 0.12s ease;
+      border: 1px solid var(--border); border-radius: 14px; padding: 13px 15px; margin-bottom: 9px;
     }
-    .tool-item:hover { background: var(--card-hover); transform: translateY(-1px); }
     .item-meta { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; flex-wrap: wrap; }
     .tag-chip { font-size: 11px; font-weight: 700; color: var(--blue); background: rgba(56,189,248,0.13); padding: 2px 7px; border-radius: 5px; }
     .new-pill { font-size: 10.5px; font-weight: 800; color: #0f172a; background: var(--emerald); padding: 2px 6px; border-radius: 5px; }
-    .aff-pill { font-size: 10.5px; font-weight: 700; color: #fde68a; background: rgba(250,204,21,0.16); padding: 2px 6px; border-radius: 5px; }
+    .limit-pill { font-size: 10.5px; font-weight: 700; color: #fef08a; background: rgba(255,232,77,0.14); padding: 2px 6px; border-radius: 5px; }
     .date-txt { font-size: 11px; color: var(--muted); }
     .tool-item h3 { font-size: 14.5px; font-weight: 700; margin-bottom: 2px; }
     .tool-item p { font-size: 12.5px; color: var(--muted); }
-    .arrow { font-size: 17px; font-weight: 800; color: var(--gold); flex-shrink: 0; }
-    footer { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 26px; }
+    .arrow { font-size: 16px; font-weight: 800; color: var(--gold); flex-shrink: 0; }
+    .hidden { display: none; }
+    footer { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 24px; }
   </style>
 </head>
 <body>
   <main class="wrap">
-    <div class="disclosure">⚠️ 본 페이지에는 자체 유료 디지털 상품 및 제휴 마케팅(SaaS·쿠팡 파트너스 등) 링크가 포함되어 있으며, 제휴 링크를 통한 가입·구매 시 일정액의 수수료를 제공받습니다.</div>
+    <div class="disclosure">※ 이 페이지의 일부 링크에는 쿠팡 파트너스 등 제휴(대가성) 링크가 포함될 수 있으며, 구매 시 일정액의 수수료를 제공받습니다. (구매 가격은 동일합니다)</div>
     <header>
-      <span class="avatar-pill">해뎐 · 실무 & 생활 치트키 허브</span>
-      <h1>방금 영상에서 본 링크 바로가기</h1>
-      <p>매일 자동 업데이트 · 최종 갱신 2026-12-04 23:05 KST</p>
+      <span class="avatar-pill">@goeus_0520 · 공식 아카이브</span>
+      <h1>월 구독료·작업 시간 줄이는 무료 툴 &amp; 살림 기준표</h1>
+      <p>포토샵·PPT·PDF 무료 대체 사이트 아카이브 · 갱신 2026-12-05 12:41</p>
     </header>
 
-    <div class="sec-title"><span>🔥 시간·돈 아끼는 실무 필수 번들</span></div>
-    
+    <div class="mode-tabs">
+      <button id="btnTabTool" class="mode-btn active" onclick="showPane('tool')">⚡ 툴도감 (무료 AI·사이트)</button>
+      <button id="btnTabLiving" class="mode-btn" onclick="showPane('living')">🏠 해뎐 (자취·가전 계산기)</button>
+    </div>
+
+    <section id="pane-tool">
+      <!-- 1. 유료 아카이브 & 자동화 시트 (29,000원) -->
+      
             <article class="offer-card offer-gold">
               <div class="offer-top">
-                <span class="badge">BEST · 즉시 다운로드</span>
-                
-                <span class="price">₩29,000 ($19 평생 소장)</span>
+                <span class="badge">1순위 · 평생 소장 DB &amp; 자동화 시트</span>
+                <span class="price">₩29,000 ($19)</span>
               </div>
-              <h2>2026 직장인·1인셀러 무매크로 자동계산 워크북 4종 번들</h2>
-              <p>스마트스토어 마진·ROAS + 대출·전월세 비교 + 가계부 대시보드 + 연말정산 환급 계산기 통합본</p>
+              <h2>🔥 실전 무료 AI·꿀사이트 &amp; 무매크로 자동계산 통합 패키지</h2>
+              <p>구독료 아끼는 분야별 무료 대체 웹툴 아카이브 + 직장인·자취·셀러 자동계산 시트 4종 통합본</p>
               <div class="btn-row">
-                <a class="btn-pri" href="https://scopekit-studio.lemonsqueezy.com/checkout/buy/ba4f11c6-8609-49c0-a947-39bead163d74" target="_blank" rel="noopener">지금 바로 확인하기 →</a>
-                <a class="btn-sec" href="https://0520goeus.github.io/excel-store/" target="_blank" rel="noopener">상세 미리보기</a>
-              </div>
-            </article>
-            
-            <article class="offer-card offer-emerald">
-              <div class="offer-top">
-                <span class="badge">무료 웹툴 · 실무/생활 계산기</span>
-                <span class="aff-pill">제휴포함</span>
-                <span class="price">100% 무료</span>
-              </div>
-              <h2>1초 실측 계산기 통합 연구소 (연말정산·마진·대출·가전 스펙)</h2>
-              <p>회원가입 0원 · 브라우저에서 바로 계산하는 실무 치트키 모음</p>
-              <div class="btn-row">
-                <a class="btn-pri" href="https://0520goeus.github.io/seller-margin-calc/" target="_blank" rel="noopener">지금 바로 확인하기 →</a>
-                <a class="btn-sec" href="https://0520goeus.github.io/smart-buy-kr/" target="_blank" rel="noopener">가전 호구방지 판독기</a>
+                <a class="btn-pri" href="https://scopekit-studio.lemonsqueezy.com/checkout/buy/ba4f11c6-8609-49c0-a947-39bead163d74" target="_blank" rel="noopener">아카이브 패키지 확인하기 →</a>
+                <a class="btn-sec" href="https://0520goeus.github.io/excel-store/" target="_blank" rel="noopener">구성 상세 보기</a>
               </div>
             </article>
             
 
-    <div class="sec-title"><span>⚡ 추천 실무 자동화 리소스</span></div>
-            <a class="tool-item saas-item" href="https://0520goeus.github.io/excel-store/" target="_blank" rel="noopener">
-              <div>
-                <div class="item-meta"><span class="tag-chip">실무 추천 툴</span></div>
-                <h3>2026 직장인·1인셀러 무매크로 자동계산 워크북 4종</h3>
-                <p>마진·ROAS·대출·연말정산 수식 100% 자동화 시트 즉시 다운로드</p>
+      <!-- 2. 이번 주 신규 사이트 7개 무료 아카이브 -->
+      <div class="sec-title"><span>📂 이번 주 신규 무료 사이트 7선 (즉시 이동)</span></div>
+      <div class="week-box">
+        
+            <a class="week-chip" href="https://0520goeus.github.io/smart-buy-kr/" target="_blank" rel="noopener">
+              <span class="wk-num">1</span>
+              <div class="wk-body">
+                <strong>평수별 가전 호구방지 스펙 판독기</strong>
+                <small>가전 스펙 판독기 · 무료 구간 제공</small>
               </div>
               <span class="arrow">↗</span>
             </a>
             
+            <a class="week-chip" href="https://pixian.ai/" target="_blank" rel="noopener">
+              <span class="wk-num">2</span>
+              <div class="wk-body">
+                <strong>Pixian.AI</strong>
+                <small>무료 AI 배경제거 · 무료 구간 제공</small>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="week-chip" href="https://0520goeus.github.io/yearend-tax-kr/" target="_blank" rel="noopener">
+              <span class="wk-num">3</span>
+              <div class="wk-body">
+                <strong>2026 연말정산 카드 황금비율 &amp; 환급액 3초 계산기</strong>
+                <small>무료 연말정산 치트키 · 무료 구간 제공</small>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="week-chip" href="https://0520goeus.github.io/elec-calc/" target="_blank" rel="noopener">
+              <span class="wk-num">4</span>
+              <div class="wk-body">
+                <strong>한전 누진제 반영 난방·생활가전 24종 한달 전기요금 계산기</strong>
+                <small>무료 전기세 실측 · 무료 구간 제공</small>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="week-chip" href="https://tools.pdf24.org/ko/" target="_blank" rel="noopener">
+              <span class="wk-num">5</span>
+              <div class="wk-body">
+                <strong>PDF24 Tools</strong>
+                <small>PDF 무제한 무료 · 완전 무료 · 워터마크 없음</small>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="week-chip" href="https://squoosh.app/" target="_blank" rel="noopener">
+              <span class="wk-num">6</span>
+              <div class="wk-body">
+                <strong>Squoosh</strong>
+                <small>무료 이미지 압축 · 무제한 무료 · 서버 미전송 보안</small>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="week-chip" href="https://pairdrop.net/" target="_blank" rel="noopener">
+              <span class="wk-num">7</span>
+              <div class="wk-body">
+                <strong>PairDrop</strong>
+                <small>무설치 파일전송 · 무제한 무료 · 원본 화질 유지</small>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+      </div>
 
-    <div class="sec-title">
-      <span>🎬 영상 속 무료 AI·웹툴 최신순</span>
-      <span style="font-size:11.5px;color:#94a3b8;">총 4개</span>
-    </div>
-    <input id="q" class="search-box" type="search" placeholder="찾으시는 툴 이름이나 키워드 검색 (예: 누끼, PDF, 연말정산)" />
-    <div id="list">
-      
+      <!-- 3. 최신 릴스별 사이트 링크 (최신이 맨 위) -->
+      <div class="sec-title">
+        <span>🎬 릴스별 무료 사이트 전체 검색</span>
+        <span style="font-size:11.5px;color:#94a3b8;">총 10개</span>
+      </div>
+      <input id="q" class="search-box" type="search" placeholder="툴 이름·기능 검색 (예: 누끼, PDF, 포토샵, 압축)" />
+      <div id="list">
+        
             <a class="tool-item" data-search="평수별 가전 호구방지 스펙 판독기 — 원룸 가전 사서 전기세 두 배로 날리는 이유 가전 스펙 판독기 방 평수의 일 점 삼 배 사용면적 기준만 맞추면 구매비와 연간 필터 유지비를 동시에 십오만 원 이상 아낄 수 있습니다"
                href="https://0520goeus.github.io/smart-buy-kr/" target="_blank" rel="noopener">
               <div>
                 <div class="item-meta">
-                  <span class="new-pill">NEW</span>
+                  <span class="new-pill">최신</span>
                   <span class="tag-chip">가전 스펙 판독기</span>
+                  
                   <span class="date-txt">2026-12-04</span>
-                  <span class="aff-pill">제휴</span>
                 </div>
                 <h3>평수별 가전 호구방지 스펙 판독기 — 원룸 가전 사서 전기세 두 배로 날리는 이유</h3>
                 <p>방 평수의 일 점 삼 배 사용면적 기준만 맞추면 구매비와 연간 필터 유지비를 동시에 십오만 원 이상 아낄 수 있습니다</p>
@@ -169,8 +223,8 @@
                 <div class="item-meta">
                   
                   <span class="tag-chip">무료 AI 배경제거</span>
-                  <span class="date-txt">2026-12-04</span>
                   
+                  <span class="date-txt">2026-12-04</span>
                 </div>
                 <h3>Pixian.AI — 가입 없이 바로 쓰는 무료 배경제거(누끼) 웹툴</h3>
                 <p>드래그 앤 드롭 즉시 배경 투명화 PNG 저장 (0.25MP 구간 무료·무워터마크)</p>
@@ -184,8 +238,8 @@
                 <div class="item-meta">
                   
                   <span class="tag-chip">무료 연말정산 치트키</span>
-                  <span class="date-txt">2026-12-04</span>
                   
+                  <span class="date-txt">2026-12-04</span>
                 </div>
                 <h3>2026 연말정산 카드 황금비율 &amp; 환급액 3초 계산기</h3>
                 <p>총급여 25% 문턱 기준 신용카드·체크카드 최적 공제 비율 즉시 계산</p>
@@ -199,8 +253,8 @@
                 <div class="item-meta">
                   
                   <span class="tag-chip">무료 전기세 실측</span>
+                  
                   <span class="date-txt">2026-12-03</span>
-                  <span class="aff-pill">제휴</span>
                 </div>
                 <h3>한전 누진제 반영 난방·생활가전 24종 한달 전기요금 계산기</h3>
                 <p>전기히터 vs 탄소매트·가습기·건조기 하루 사용시간별 월 요금 비교</p>
@@ -208,11 +262,140 @@
               <span class="arrow">↗</span>
             </a>
             
-    </div>
+            <a class="tool-item" data-search="pdf24 tools — 횟수 제한·워터마크 없는 40종 무료 pdf 편집기 pdf 무제한 무료 유료 pdf 구독 대체 · 병합·압축·분할·한글 ocr까지 가입 없이 브라우저 처리"
+               href="https://tools.pdf24.org/ko/" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta">
+                  
+                  <span class="tag-chip">PDF 무제한 무료</span>
+                  <span class="limit-pill">완전 무료 · 워터마크 없음</span>
+                  <span class="date-txt">2026-12-05</span>
+                </div>
+                <h3>PDF24 Tools — 횟수 제한·워터마크 없는 40종 무료 PDF 편집기</h3>
+                <p>유료 PDF 구독 대체 · 병합·압축·분할·한글 OCR까지 가입 없이 브라우저 처리</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" data-search="squoosh — 구글 오픈소스 무손실 이미지 용량 80% 압축기 무료 이미지 압축 서버 업로드 없이 내 브라우저 안에서 webp·avif 고화질 즉시 변환"
+               href="https://squoosh.app/" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta">
+                  
+                  <span class="tag-chip">무료 이미지 압축</span>
+                  <span class="limit-pill">무제한 무료 · 서버 미전송 보안</span>
+                  <span class="date-txt">2026-12-04</span>
+                </div>
+                <h3>Squoosh — 구글 오픈소스 무손실 이미지 용량 80% 압축기</h3>
+                <p>서버 업로드 없이 내 브라우저 안에서 WebP·AVIF 고화질 즉시 변환</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" data-search="pairdrop — 아이폰↔윈도우 카톡 없이 원본 화질 1초 전송 무설치 파일전송 가입·설치 없이 브라우저만 열면 같은 와이파이·6자리 코드로 즉시 전송"
+               href="https://pairdrop.net/" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta">
+                  
+                  <span class="tag-chip">무설치 파일전송</span>
+                  <span class="limit-pill">무제한 무료 · 원본 화질 유지</span>
+                  <span class="date-txt">2026-12-04</span>
+                </div>
+                <h3>PairDrop — 아이폰↔윈도우 카톡 없이 원본 화질 1초 전송</h3>
+                <p>가입·설치 없이 브라우저만 열면 같은 와이파이·6자리 코드로 즉시 전송</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" data-search="photopea — 포토샵 구독 없이 브라우저에서 psd 레이어 편집 무료 psd 편집 설치 0원 · psd·ai·xd 원본 그대로 열고 글자·누끼 수정 후 즉시 저장"
+               href="https://www.photopea.com/" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta">
+                  
+                  <span class="tag-chip">무료 PSD 편집</span>
+                  <span class="limit-pill">기본 편집 무제한 무료(광고 포함)</span>
+                  <span class="date-txt">2026-12-04</span>
+                </div>
+                <h3>Photopea — 포토샵 구독 없이 브라우저에서 PSD 레이어 편집</h3>
+                <p>설치 0원 · PSD·AI·XD 원본 그대로 열고 글자·누끼 수정 후 즉시 저장</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" data-search="excalidraw — 로그인 없이 3분 만에 그리는 깔끔한 업무 흐름도 무료 순서도·기획 ppt 도형 줄 맞추기 대신 박스와 화살표를 1초 만에 연결·투명 png 저장"
+               href="https://excalidraw.com/" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta">
+                  
+                  <span class="tag-chip">무료 순서도·기획</span>
+                  <span class="limit-pill">개인 캔버스 무제한 무료</span>
+                  <span class="date-txt">2026-12-04</span>
+                </div>
+                <h3>Excalidraw — 로그인 없이 3분 만에 그리는 깔끔한 업무 흐름도</h3>
+                <p>PPT 도형 줄 맞추기 대신 박스와 화살표를 1초 만에 연결·투명 PNG 저장</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" data-search="cloudconvert — 설치 없이 문서·오디오·영상 포맷 변환 무료 동영상 변환 mov→mp4, heic→jpg 등 까다로운 파일 포맷을 브라우저에서 깔끔 변환"
+               href="https://cloudconvert.com/" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta">
+                  
+                  <span class="tag-chip">무료 동영상 변환</span>
+                  <span class="limit-pill">하루 최대 10~25회 무료 구간 제공</span>
+                  <span class="date-txt">2026-12-04</span>
+                </div>
+                <h3>CloudConvert — 설치 없이 문서·오디오·영상 포맷 변환</h3>
+                <p>MOV→MP4, HEIC→JPG 등 까다로운 파일 포맷을 브라우저에서 깔끔 변환</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+      </div>
+    </section>
 
-    <footer>© 2026 해뎐(Haedyeon) · 무료 정적 링크 허브 (자동 갱신 시스템)</footer>
+    <section id="pane-living" class="hidden">
+      <div class="sec-title"><span>🏠 원룸·자취 사기 전 실측 계산기 (3만 원 효율 기준)</span></div>
+      
+            <a class="tool-item" href="https://0520goeus.github.io/elec-calc/?subId=ig-reel" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta"><span class="tag-chip" style="color:#34d399;background:rgba(52,211,153,.14)">난방비·전기세 실측</span></div>
+                <h3>원룸 히터 vs 전기장판·가전 24종 한달 전기요금 계산기</h3>
+                <p>소비전력(W)과 하루 사용시간만 넣으면 누진세 반영 월 요금 즉시 비교</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" href="https://0520goeus.github.io/smart-buy-kr/?subId=ig-reel" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta"><span class="tag-chip" style="color:#34d399;background:rgba(52,211,153,.14)">자취 가전 기준표</span></div>
+                <h3>사기 전 스펙 판독기 (가습기·제습기·공기청정기 적정 용량)</h3>
+                <p>원룸 평수 대비 과대 스펙·필터 유지비 함정 3초 체크리스트</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+            <a class="tool-item" href="https://0520goeus.github.io/vs-pick/?subId=ig-reel" target="_blank" rel="noopener">
+              <div>
+                <div class="item-meta"><span class="tag-chip" style="color:#34d399;background:rgba(52,211,153,.14)">생활가전 1:1 비교</span></div>
+                <h3>초음파 vs 가열식 · 전기요 vs 탄소매트 유지비 비교 사전</h3>
+                <p>세척 부품 수·소음·소비전력 기준 현실주의 비교표</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            
+    </section>
+
+    <footer>© 2026 해뎐 · 툴도감 (@goeus_0520) · 직접 사이트 연결(리다이렉트 없음)</footer>
   </main>
   <script>
+    function showPane(mode) {
+      document.getElementById('pane-tool').classList.toggle('hidden', mode !== 'tool');
+      document.getElementById('pane-living').classList.toggle('hidden', mode !== 'living');
+      document.getElementById('btnTabTool').classList.toggle('active', mode === 'tool');
+      document.getElementById('btnTabLiving').classList.toggle('active', mode === 'living');
+    }
     const q = document.getElementById('q');
     const items = Array.from(document.querySelectorAll('#list .tool-item'));
     q.addEventListener('input', () => {

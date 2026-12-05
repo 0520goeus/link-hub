@@ -1,28 +1,17 @@
 {
-  "updated_at": "2026-12-04T23:05:54+09:00",
+  "updated_at": "2026-12-05T12:41:56+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
-      "badge": "BEST · 즉시 다운로드",
-      "title": "2026 직장인·1인셀러 무매크로 자동계산 워크북 4종 번들",
-      "subtitle": "스마트스토어 마진·ROAS + 대출·전월세 비교 + 가계부 대시보드 + 연말정산 환급 계산기 통합본",
-      "price_label": "₩29,000 ($19 평생 소장)",
+      "badge": "1순위 · 평생 소장 DB & 자동화 시트",
+      "title": "🔥 실전 무료 AI·꿀사이트 & 무매크로 자동계산 통합 패키지",
+      "subtitle": "구독료 아끼는 분야별 무료 대체 웹툴 아카이브 + 직장인·자취·셀러 자동계산 시트 4종 통합본",
+      "price_label": "₩29,000 ($19)",
       "url": "https://scopekit-studio.lemonsqueezy.com/checkout/buy/ba4f11c6-8609-49c0-a947-39bead163d74",
       "secondary_url": "https://0520goeus.github.io/excel-store/",
-      "secondary_label": "상세 미리보기",
+      "secondary_label": "구성 상세 보기",
       "is_affiliate": false,
       "accent": "gold"
-    },
-    {
-      "badge": "무료 웹툴 · 실무/생활 계산기",
-      "title": "1초 실측 계산기 통합 연구소 (연말정산·마진·대출·가전 스펙)",
-      "subtitle": "회원가입 0원 · 브라우저에서 바로 계산하는 실무 치트키 모음",
-      "price_label": "100% 무료",
-      "url": "https://0520goeus.github.io/seller-margin-calc/",
-      "secondary_url": "https://0520goeus.github.io/smart-buy-kr/",
-      "secondary_label": "가전 호구방지 판독기",
-      "is_affiliate": true,
-      "accent": "emerald"
     }
   ],
   "saas_affiliates": [
@@ -65,6 +54,60 @@
       "summary": "전기히터 vs 탄소매트·가습기·건조기 하루 사용시간별 월 요금 비교",
       "url": "https://0520goeus.github.io/elec-calc/",
       "is_affiliate": true
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "PDF 무제한 무료",
+      "title": "PDF24 Tools — 횟수 제한·워터마크 없는 40종 무료 PDF 편집기",
+      "summary": "유료 PDF 구독 대체 · 병합·압축·분할·한글 OCR까지 가입 없이 브라우저 처리",
+      "url": "https://tools.pdf24.org/ko/",
+      "free_limit": "완전 무료 · 워터마크 없음",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "무료 이미지 압축",
+      "title": "Squoosh — 구글 오픈소스 무손실 이미지 용량 80% 압축기",
+      "summary": "서버 업로드 없이 내 브라우저 안에서 WebP·AVIF 고화질 즉시 변환",
+      "url": "https://squoosh.app/",
+      "free_limit": "무제한 무료 · 서버 미전송 보안",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "무설치 파일전송",
+      "title": "PairDrop — 아이폰↔윈도우 카톡 없이 원본 화질 1초 전송",
+      "summary": "가입·설치 없이 브라우저만 열면 같은 와이파이·6자리 코드로 즉시 전송",
+      "url": "https://pairdrop.net/",
+      "free_limit": "무제한 무료 · 원본 화질 유지",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "무료 PSD 편집",
+      "title": "Photopea — 포토샵 구독 없이 브라우저에서 PSD 레이어 편집",
+      "summary": "설치 0원 · PSD·AI·XD 원본 그대로 열고 글자·누끼 수정 후 즉시 저장",
+      "url": "https://www.photopea.com/",
+      "free_limit": "기본 편집 무제한 무료(광고 포함)",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "무료 순서도·기획",
+      "title": "Excalidraw — 로그인 없이 3분 만에 그리는 깔끔한 업무 흐름도",
+      "summary": "PPT 도형 줄 맞추기 대신 박스와 화살표를 1초 만에 연결·투명 PNG 저장",
+      "url": "https://excalidraw.com/",
+      "free_limit": "개인 캔버스 무제한 무료",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "무료 동영상 변환",
+      "title": "CloudConvert — 설치 없이 문서·오디오·영상 포맷 변환",
+      "summary": "MOV→MP4, HEIC→JPG 등 까다로운 파일 포맷을 브라우저에서 깔끔 변환",
+      "url": "https://cloudconvert.com/",
+      "free_limit": "하루 최대 10~25회 무료 구간 제공",
+      "is_affiliate": false
     }
   ]
 }
