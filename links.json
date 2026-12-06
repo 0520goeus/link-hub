@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:31:42+09:00",
+  "updated_at": "2026-12-06T19:01:09+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-06",
+      "tag": "무료 기기간 파일전송",
+      "title": "PairDrop — 가입·앱 설치 0원 즉시 기기 인식",
+      "summary": "페어드롭은 앱 설치와 로그인 없이 브라우저만 열면 기기 간 원본 파일을 일 초 만에 바로 전송합니다",
+      "url": "https://pairdrop.net/",
+      "free_limit": "무료 조건: 고화질 영상·압축파일 원본 속도 전송 (방 코드 숫자 6자리로 외부 전송 가능)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-05",
       "tag": "신규 무료 웹툴",
@@ -80,15 +89,6 @@
       "summary": "서버 업로드 없이 내 브라우저 안에서 WebP·AVIF 고화질 즉시 변환",
       "url": "https://squoosh.app/",
       "free_limit": "무제한 무료 · 서버 미전송 보안",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-04",
-      "tag": "무설치 파일전송",
-      "title": "PairDrop — 아이폰↔윈도우 카톡 없이 원본 화질 1초 전송",
-      "summary": "가입·설치 없이 브라우저만 열면 같은 와이파이·6자리 코드로 즉시 전송",
-      "url": "https://pairdrop.net/",
-      "free_limit": "무제한 무료 · 원본 화질 유지",
       "is_affiliate": false
     },
     {
