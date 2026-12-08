@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:00:32+09:00",
+  "updated_at": "2026-12-08T19:01:13+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-08",
+      "tag": "무료 기획 다이어그램",
+      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
+      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
+      "url": "https://excalidraw.com/",
+      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-07",
       "tag": "무료 기기간 파일전송",
@@ -98,15 +107,6 @@
       "summary": "설치 0원 · PSD·AI·XD 원본 그대로 열고 글자·누끼 수정 후 즉시 저장",
       "url": "https://www.photopea.com/",
       "free_limit": "기본 편집 무제한 무료(광고 포함)",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-04",
-      "tag": "무료 순서도·기획",
-      "title": "Excalidraw — 로그인 없이 3분 만에 그리는 깔끔한 업무 흐름도",
-      "summary": "PPT 도형 줄 맞추기 대신 박스와 화살표를 1초 만에 연결·투명 PNG 저장",
-      "url": "https://excalidraw.com/",
-      "free_limit": "개인 캔버스 무제한 무료",
       "is_affiliate": false
     },
     {
