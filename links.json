@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:00:39+09:00",
+  "updated_at": "2026-12-10T19:00:35+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-10",
+      "tag": "무료 PSD 편집",
+      "title": "Photopea — 포토샵 PSD·AI·XD 레이어 그대로 열림",
+      "summary": "포토피아는 설치 없이 웹브라우저에서 포토샵 피에스디 레이어를 그대로 열고 수정 저장하는 무료 편집기입니다",
+      "url": "https://www.photopea.com/",
+      "free_limit": "무료 조건: 실무 단축키·누끼·텍스트 수정 동일 (내 PC 폰트 불러와 즉시 썸네일 제작)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-09",
       "tag": "무료 기획 다이어그램",
@@ -98,15 +107,6 @@
       "summary": "서버 업로드 없이 내 브라우저 안에서 WebP·AVIF 고화질 즉시 변환",
       "url": "https://squoosh.app/",
       "free_limit": "무제한 무료 · 서버 미전송 보안",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-04",
-      "tag": "무료 PSD 편집",
-      "title": "Photopea — 포토샵 구독 없이 브라우저에서 PSD 레이어 편집",
-      "summary": "설치 0원 · PSD·AI·XD 원본 그대로 열고 글자·누끼 수정 후 즉시 저장",
-      "url": "https://www.photopea.com/",
-      "free_limit": "기본 편집 무제한 무료(광고 포함)",
       "is_affiliate": false
     },
     {
