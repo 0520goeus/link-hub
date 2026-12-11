@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:00:35+09:00",
+  "updated_at": "2026-12-11T19:00:40+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-11",
+      "tag": "무료 이미지 압축",
+      "title": "Squoosh — 슬라이더로 원본 화질 1대1 비교",
+      "summary": "구글이 만든 무료 웹툴 스쿠시는 서버 업로드 없이 브라우저에서 사진 용량을 팔십 퍼센트 줄여줍니다",
+      "url": "https://squoosh.app/",
+      "free_limit": "무료 조건: 화질 유지한 채 용량 최대 80% 압축 (서버 전송 없이 내 브라우저 처리)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-10",
       "tag": "무료 PSD 편집",
@@ -99,15 +108,6 @@
       "summary": "전기히터 vs 탄소매트·가습기·건조기 하루 사용시간별 월 요금 비교",
       "url": "https://0520goeus.github.io/elec-calc/",
       "is_affiliate": true
-    },
-    {
-      "date": "2026-12-04",
-      "tag": "무료 이미지 압축",
-      "title": "Squoosh — 구글 오픈소스 무손실 이미지 용량 80% 압축기",
-      "summary": "서버 업로드 없이 내 브라우저 안에서 WebP·AVIF 고화질 즉시 변환",
-      "url": "https://squoosh.app/",
-      "free_limit": "무제한 무료 · 서버 미전송 보안",
-      "is_affiliate": false
     },
     {
       "date": "2026-12-04",
