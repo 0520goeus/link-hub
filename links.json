@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:00:37+09:00",
+  "updated_at": "2026-12-14T19:00:37+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -24,6 +24,15 @@
   ],
   "reel_links": [
     {
+      "date": "2026-12-14",
+      "tag": "무료 기획 다이어그램",
+      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
+      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
+      "url": "https://excalidraw.com/",
+      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
+      "is_affiliate": false
+    },
+    {
       "date": "2026-12-13",
       "tag": "무료 이미지 압축",
       "title": "Squoosh — 슬라이더로 원본 화질 1대1 비교",
@@ -39,15 +48,6 @@
       "summary": "포토피아는 설치 없이 웹브라우저에서 포토샵 피에스디 레이어를 그대로 열고 수정 저장하는 무료 편집기입니다",
       "url": "https://www.photopea.com/",
       "free_limit": "무료 조건: 실무 단축키·누끼·텍스트 수정 동일 (내 PC 폰트 불러와 즉시 썸네일 제작)",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-09",
-      "tag": "무료 기획 다이어그램",
-      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
-      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
-      "url": "https://excalidraw.com/",
-      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
       "is_affiliate": false
     },
     {
