@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:00:37+09:00",
+  "updated_at": "2026-12-15T19:00:41+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-15",
+      "tag": "무료 PDF 실무툴",
+      "title": "PDF24 Tools — 병합·분할·용량압축·서명 40종 무료",
+      "summary": "피디에프 이십사 툴즈는 횟수 제한과 워터마크 없이 병합 압축 텍스트 추출까지 마흔 개 기능을 무료로 씁니다",
+      "url": "https://tools.pdf24.org/ko/",
+      "free_limit": "무료 조건: 결과물 워터마크·일일 횟수 제한 없음 (스캔 문서 글자 추출까지 브라우저 처리)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-14",
       "tag": "무료 기획 다이어그램",
@@ -66,15 +75,6 @@
       "summary": "새로 공개된 무료 웹툴 glamscribe 사이트를 쓰면 복잡한 설치 없이 브라우저에서 바로 해결됩니다",
       "url": "https://glamscribe.com",
       "free_limit": "무료 조건: 몇 초 만에 실무 결과물 깔끔 출력 (PC·모바일 어디서나 동일하게 작동)",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-05",
-      "tag": "무료 PDF 실무툴",
-      "title": "PDF24 Tools — 병합·분할·용량압축·서명 40종 무료",
-      "summary": "피디에프 이십사 툴즈는 횟수 제한과 워터마크 없이 병합 압축 텍스트 추출까지 마흔 개 기능을 무료로 씁니다",
-      "url": "https://tools.pdf24.org/ko/",
-      "free_limit": "무료 조건: 결과물 워터마크·일일 횟수 제한 없음 (스캔 문서 글자 추출까지 브라우저 처리)",
       "is_affiliate": false
     },
     {
