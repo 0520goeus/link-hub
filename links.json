@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:00:40+09:00",
+  "updated_at": "2026-12-25T19:00:39+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-25",
+      "tag": "무료 이미지 압축",
+      "title": "Squoosh — 슬라이더로 원본 화질 1대1 비교",
+      "summary": "구글이 만든 무료 웹툴 스쿠시는 서버 업로드 없이 브라우저에서 사진 용량을 팔십 퍼센트 줄여줍니다",
+      "url": "https://squoosh.app/",
+      "free_limit": "무료 조건: 화질 유지한 채 용량 최대 80% 압축 (서버 전송 없이 내 브라우저 처리)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-24",
       "tag": "신규 무료 웹툴",
@@ -66,15 +75,6 @@
       "summary": "새로 공개된 무료 웹툴 math3 사이트를 쓰면 복잡한 설치 없이 브라우저에서 바로 해결됩니다",
       "url": "https://math3.tamnd.com/read/a1/",
       "free_limit": "무료 조건: 몇 초 만에 실무 결과물 깔끔 출력 (PC·모바일 어디서나 동일하게 작동)",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "무료 이미지 압축",
-      "title": "Squoosh — 슬라이더로 원본 화질 1대1 비교",
-      "summary": "구글이 만든 무료 웹툴 스쿠시는 서버 업로드 없이 브라우저에서 사진 용량을 팔십 퍼센트 줄여줍니다",
-      "url": "https://squoosh.app/",
-      "free_limit": "무료 조건: 화질 유지한 채 용량 최대 80% 압축 (서버 전송 없이 내 브라우저 처리)",
       "is_affiliate": false
     },
     {
