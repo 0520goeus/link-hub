@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:00:39+09:00",
+  "updated_at": "2026-12-26T19:00:31+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,15 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-26",
+      "tag": "신규 무료 웹툴",
+      "title": "Arcadebop — 복잡한 설정 없이 핵심 기능 바로 실행",
+      "summary": "새로 공개된 무료 웹툴 arcadebop 사이트를 쓰면 복잡한 설치 없이 브라우저에서 바로 해결됩니다",
+      "url": "https://arcadebop.com/game/time-echo/",
+      "free_limit": "무료 조건: 몇 초 만에 실무 결과물 깔끔 출력 (PC·모바일 어디서나 동일하게 작동)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-25",
       "tag": "무료 이미지 압축",
