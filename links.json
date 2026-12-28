@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:00:31+09:00",
+  "updated_at": "2026-12-28T19:00:31+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -23,6 +23,24 @@
     }
   ],
   "reel_links": [
+    {
+      "date": "2026-12-28",
+      "tag": "무료 기획 다이어그램",
+      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
+      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
+      "url": "https://excalidraw.com/",
+      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
+      "is_affiliate": false
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "신규 무료 웹툴",
+      "title": "Worknproof — 복잡한 설정 없이 핵심 기능 바로 실행",
+      "summary": "새로 공개된 무료 웹툴 worknproof 사이트를 쓰면 복잡한 설치 없이 브라우저에서 바로 해결됩니다",
+      "url": "https://www.worknproof.online/companies?no_careers=1",
+      "free_limit": "무료 조건: 몇 초 만에 실무 결과물 깔끔 출력 (PC·모바일 어디서나 동일하게 작동)",
+      "is_affiliate": false
+    },
     {
       "date": "2026-12-26",
       "tag": "신규 무료 웹툴",
@@ -93,15 +111,6 @@
       "summary": "피디에프 이십사 툴즈는 횟수 제한과 워터마크 없이 병합 압축 텍스트 추출까지 마흔 개 기능을 무료로 씁니다",
       "url": "https://tools.pdf24.org/ko/",
       "free_limit": "무료 조건: 결과물 워터마크·일일 횟수 제한 없음 (스캔 문서 글자 추출까지 브라우저 처리)",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-14",
-      "tag": "무료 기획 다이어그램",
-      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
-      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
-      "url": "https://excalidraw.com/",
-      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
       "is_affiliate": false
     },
     {
