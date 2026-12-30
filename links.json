@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:00:34+09:00",
+  "updated_at": "2026-12-30T19:00:24+09:00",
   "keyword": "링크",
   "evergreen_offers": [
     {
@@ -24,21 +24,21 @@
   ],
   "reel_links": [
     {
+      "date": "2026-12-30",
+      "tag": "무료 기획 다이어그램",
+      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
+      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
+      "url": "https://excalidraw.com/",
+      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
+      "is_affiliate": false
+    },
+    {
       "date": "2026-12-29",
       "tag": "무료 기기간 파일전송",
       "title": "PairDrop — 가입·앱 설치 0원 즉시 기기 인식",
       "summary": "페어드롭은 앱 설치와 로그인 없이 브라우저만 열면 기기 간 원본 파일을 일 초 만에 바로 전송합니다",
       "url": "https://pairdrop.net/",
       "free_limit": "무료 조건: 고화질 영상·압축파일 원본 속도 전송 (방 코드 숫자 6자리로 외부 전송 가능)",
-      "is_affiliate": false
-    },
-    {
-      "date": "2026-12-28",
-      "tag": "무료 기획 다이어그램",
-      "title": "Excalidraw — 박스와 화살표가 자동으로 깔끔 연결",
-      "summary": "엑스칼리드로우는 로그인 없이 접속 즉시 깔끔한 손그림 스타일 순서도와 화면 설계도를 삼 분 만에 완성합니다",
-      "url": "https://excalidraw.com/",
-      "free_limit": "무료 조건: 공유 링크 하나로 팀원 동시 스케치 (오픈소스 아키텍처 라이브러리 내장)",
       "is_affiliate": false
     },
     {
